@@ -42,11 +42,11 @@ steps:
     row_layout: {status: done, note: "8 列 21 字（殆知阁 geom）"}
     checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）"}
   1f:
-    borrow_run: {status: partial, on: 2026-12-07, file: 经验/实验记录/2026-12-07-借库首跑.md, vols_done: "02,12", admit_rate: "99.3%", body_admit_rate: "99.3%", pending_cells: 435, pending_rate: "0.7%", seg_check_cols: 203, per_vol: "02: 99.3%／待审 178；12: 99.2%／待审 257", note: "本机沙箱：cv 0.10.36（册钉 0.10.31，--allow-cv-mismatch）、GUJI_CORPUS_DRIFT=warn、空人裁事件目录；不入库不存包"}
+    borrow_run: {status: partial, on: 2026-12-07, file: 经验/实验记录/2026-12-07-借库首跑.md, vols_done: "01,02,12", admit_rate: "98.6%", body_admit_rate: "98.6%", pending_cells: 1127, pending_rate: "1.4%", seg_check_cols: 346, per_vol: "01: 96.2%／待审 692；02: 99.3%／待审 178；12: 99.2%／待审 257", note: "本机沙箱：cv 0.10.36（册钉 0.10.31，--allow-cv-mismatch）、GUJI_CORPUS_DRIFT=warn、空人裁事件目录；不入库不存包"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending}
 dashboard:
-  stage: 1f 借库首跑（先行册 02,12 已跑）
-  first_exit: "过（放行 ≥90%、正文页 ≥95%）；待审 0.7%，目标 0.3%"
+  stage: 1f 借库首跑（先行册 01,02,12 已跑）
+  first_exit: "过（放行 ≥90%、正文页 ≥95%）；待审 1.4%，目标 0.3%"
   block: "无（推库、登记、COS 已授权并做完）"
-  next: "跑册 01（封面／目录页型已声明）；先看 seg check 列（字块过高、漏切）；装 cv 0.10.31 复跑核差"
+  next: "先看 seg check 列（字块过高、漏切）与册 01 目录页对位；先行册正式跑与首批快审；装 cv 0.10.31 复跑核差"
