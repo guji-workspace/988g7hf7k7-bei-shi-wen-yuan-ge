@@ -46,6 +46,7 @@ steps:
     glyph_review: {status: pending}
     book_text_entry: {status: pending}
 dashboard:
+  policy: "第二步全自动接力（Sheldon 12-07 契约）：G1 后 正式跑→推包→标 main→出首批快审页，不再等用户点头；标 main 是默认操作；上站（G2）才问"
   stage: 1f 借库首跑（先行册 01,02,12 已跑）
   first_exit: "过（放行 ≥90%、正文页 ≥95%）；待审 1.4%，目标 0.3%"
   block: "无（推库、登记、COS 已授权并做完）"
