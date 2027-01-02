@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-04",
+ "built_with": {
+  "cv_version": "0.10.31",
+  "cv_commit": ""
+ },
+ "note": "",
+ "base": 37,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/bei_wyg_daizhige.txt",
+   "size": 3690164,
+   "sha256": "dc3c826f6c667a8d31869d759fea19df4106fe0bc8000177bd6e9638a1b02aa0",
+   "store": "r2"
+  }
+ ]
+}

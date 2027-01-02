@@ -1,0 +1,9 @@
+# 《北史》文淵閣本第 42 册：Commons 文淵閣四庫全書 0267冊.djvu 第 766–812 页，一页拆四个半叶。
+id: "42"
+title: 北史 第42册
+raw_dir: data_full/42
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+corpus: 1          # 新书总号 1 = 底库 b37 + 书库 v1
+dev_set: []   # 登记后按页数填等距页，试跑叠图后再换成各页型典型页
+notes: "全书登记（2026-12-07 WYG-B，用户授权）；非先行册。"

@@ -1,0 +1,13 @@
+# 《北史》文淵閣本第 1 册：Commons 文淵閣四庫全書 0266冊.djvu 第 6–51 页，一页拆四个半叶。
+id: "01"
+title: 北史 第1册
+raw_dir: data_full/01
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+corpus: 1          # 新书总号 1 = 底库 b37 + 书库 v1
+dev_set: []   # 登记后按页数填等距页，试跑叠图后再换成各页型典型页
+notes: "先行册候选（2026-12-04 WYG 开书；体检用）。"
+# 页型（12-04 体检单：封面与卷首目录页；目录页要录，按 roster 处理）
+page_kinds:
+  cover: [1]
+  roster: ["3-95"]
